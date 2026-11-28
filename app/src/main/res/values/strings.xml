@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">イベントカウントダウン</string>
+    <string name="widget_title">イベントカウントダウン</string>
+    <string name="no_events">これからのイベントはありません</string>
+    <string name="add_event">イベントを追加</string>
+    <string name="edit_event">イベントを編集</string>
+    <string name="event_name_label">イベント名</string>
+    <string name="event_name_hint">イベント名を入力</string>
+    <string name="event_date_label">日付</string>
+    <string name="save">保存</string>
+    <string name="delete">削除</string>
+    <string name="delete_confirm_title">イベントの削除</string>
+    <string name="delete_confirm_message">このイベントを削除してもよろしいですか？</string>
+    <string name="cancel">キャンセル</string>
+    <string name="today">今日</string>
+    <string name="days_left_format">あと%d日</string>
+    <string name="widget_description">イベントまでの残り日数をホーム画面に常時表示します。</string>
+</resources>

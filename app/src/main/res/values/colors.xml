@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 仕様書指定カラー -->
+    <color name="bg_cream">#FAF3E7</color>
+    <color name="card_cream">#FFFDF8</color>
+    <color name="text_primary">#4A3222</color>
+    <color name="text_secondary">#9A7B63</color>
+    <color name="terracotta_normal">#C4663F</color>
+    <color name="terracotta_urgent">#B3402A</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- 補助カラー -->
+    <color name="divider_line">#E8DECE</color>
+    <color name="button_delete">#D32F2F</color>
+    <color name="card_stroke">#EADDC8</color>
+</resources>
